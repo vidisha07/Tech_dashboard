@@ -1,0 +1,128 @@
+
+import os
+import hashlib
+from datetime import datetime, timezone, date
+
+import duckdb
+import praw
+from dotenv import load_dotenv
+
+load_dotenv()
+
+DB_PATH = os.getenv("DB_PATH", "db/tech_intel.duckdb")
+
+SUBREDDITS = [
+    # start small; you can expand later
+    ("technology", "hot"),
+    ("artificial", "hot"),
+    ("MachineLearning", "hot"),
+    ("datascience", "hot"),
+]
+
+POSTS_PER_SUB = int(os.getenv("REDDIT_POSTS_PER_SUB", "50"))
+
+def sha(s: str) -> str:
+    return hashlib.sha256(s.encode("utf-8")).hexdigest()
+
+def utc_ts_from_created(created_utc: float) -> datetime:
+    return datetime.fromtimestamp(created_utc, tz=timezone.utc).replace(tzinfo=None)  # store naive UTC
+
+def ensure_table(con: duckdb.DuckDBPyConnection):
+    # If you already created tech_events, this won't change it; it's just a safety net.
+    con.execute("""
+    CREATE TABLE IF NOT EXISTS tech_events (
+        source VARCHAR,
+        entity_id VARCHAR,
+        title VARCHAR,
+        url VARCHAR,
+        author VARCHAR,
+        published_at TIMESTAMP,
+        engagement INTEGER,
+        content_hash VARCHAR,
+        snapshot_date DATE
+    );
+    """)
+
+def upsert_events(con: duckdb.DuckDBPyConnection, rows):
+    # Avoid duplicates by content_hash + source (or just content_hash if you prefer)
+    con.execute("""
+    CREATE TEMP TABLE IF NOT EXISTS _reddit_stage AS
+    SELECT * FROM tech_events WHERE 1=0;
+    """)
+    con.execute("DELETE FROM _reddit_stage;")
+    con.executemany("""
+        INSERT INTO _reddit_stage
+        (source, entity_id, title, url, author, published_at, engagement, content_hash, snapshot_date)
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+    """, rows)
+
+    con.execute("""
+    INSERT INTO tech_events
+    SELECT s.*
+    FROM _reddit_stage s
+    LEFT JOIN tech_events t
+      ON t.source = s.source AND t.content_hash = s.content_hash
+    WHERE t.content_hash IS NULL;
+    """)
+
+def main():
+    client_id = os.getenv("REDDIT_CLIENT_ID")
+    client_secret = os.getenv("REDDIT_CLIENT_SECRET")
+    user_agent = os.getenv("REDDIT_USER_AGENT")
+
+    if not (client_id and client_secret and user_agent):
+        raise SystemExit("Missing REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET / REDDIT_USER_AGENT in .env")
+
+    reddit = praw.Reddit(
+        client_id=client_id,
+        client_secret=client_secret,
+        user_agent=user_agent,
+    )
+
+    con = duckdb.connect(DB_PATH)
+    ensure_table(con)
+
+    today = date.today()
+    rows = []
+
+    for sub, listing in SUBREDDITS:
+        subreddit = reddit.subreddit(sub)
+
+        if listing == "hot":
+            submissions = subreddit.hot(limit=POSTS_PER_SUB)
+        elif listing == "new":
+            submissions = subreddit.new(limit=POSTS_PER_SUB)
+        elif listing == "top":
+            submissions = subreddit.top(limit=POSTS_PER_SUB, time_filter="day")
+        else:
+            submissions = subreddit.hot(limit=POSTS_PER_SUB)
+
+        for s in submissions:
+            permalink = f"https://www.reddit.com{s.permalink}"
+            author = getattr(s.author, "name", None) or "[deleted]"
+            published_at = utc_ts_from_created(s.created_utc)
+            engagement = int((s.score or 0) + (s.num_comments or 0))
+
+            # content_hash should be stable. Reddit submission id is perfect.
+            content_hash = sha(f"reddit:{s.id}")
+
+            entity_id = f"{sub}|{listing}"
+
+            rows.append((
+                "reddit",
+                entity_id,
+                s.title,
+                permalink,
+                author,
+                published_at,
+                engagement,
+                content_hash,
+                today
+            ))
+
+    upsert_events(con, rows)
+    con.close()
+    print(f"Inserted {len(rows)} staged rows (deduped on insert).")
+
+if __name__ == "__main__":
+    main()

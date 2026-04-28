@@ -1,0 +1,586 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20242.24.0910.0334                               -->
+<workbook original-version='18.1' source-build='2024.2.3 (20242.24.0910.0334)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <_.fcp.AnimationOnByDefault.true...AnimationOnByDefault />
+    <_.fcp.MarkAnimation.true...MarkAnimation />
+    <_.fcp.ObjectModelEncapsulateLegacy.true...ObjectModelEncapsulateLegacy />
+    <_.fcp.ObjectModelTableType.true...ObjectModelTableType />
+    <_.fcp.SchemaViewerObjectModel.true...SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <_.fcp.AnimationOnByDefault.false...style>
+    <_.fcp.AnimationOnByDefault.false..._.fcp.MarkAnimation.true...style-rule element='animation'>
+      <_.fcp.AnimationOnByDefault.false...format attr='animation-on' value='ao-on' />
+    </_.fcp.AnimationOnByDefault.false..._.fcp.MarkAnimation.true...style-rule>
+  </_.fcp.AnimationOnByDefault.false...style>
+  <datasources>
+    <datasource caption='dashboard_data' inline='true' name='federated.1wwdmrz185gt4113tgfmm077kxes' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='dashboard_data' name='textscan.1asbrce1d59g0p18xo3741cz0fp4'>
+            <connection class='textscan' directory='/Users/vidishaparmar/Desktop/tech_intelligence_engine/data/output' filename='dashboard_data.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <_.fcp.ObjectModelEncapsulateLegacy.false...relation connection='textscan.1asbrce1d59g0p18xo3741cz0fp4' name='dashboard_data.csv' table='[dashboard_data#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='source' ordinal='0' />
+            <column datatype='string' name='title' ordinal='1' />
+            <column datatype='string' name='url' ordinal='2' />
+            <column datatype='integer' name='score' ordinal='3' />
+            <column datatype='datetime' name='published_at' ordinal='4' />
+            <column datatype='date' name='collected_date' ordinal='5' />
+            <column datatype='integer' name='title_length' ordinal='6' />
+          </columns>
+        </_.fcp.ObjectModelEncapsulateLegacy.false...relation>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...relation connection='textscan.1asbrce1d59g0p18xo3741cz0fp4' name='dashboard_data.csv' table='[dashboard_data#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='source' ordinal='0' />
+            <column datatype='string' name='title' ordinal='1' />
+            <column datatype='string' name='url' ordinal='2' />
+            <column datatype='integer' name='score' ordinal='3' />
+            <column datatype='datetime' name='published_at' ordinal='4' />
+            <column datatype='date' name='collected_date' ordinal='5' />
+            <column datatype='integer' name='title_length' ordinal='6' />
+          </columns>
+        </_.fcp.ObjectModelEncapsulateLegacy.true...relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[dashboard_data.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>source</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[source]</local-name>
+            <parent-name>[dashboard_data.csv]</parent-name>
+            <remote-alias>source</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dashboard_data.csv_8134173CE0C5447C8696881A3D1F6F6D]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>title</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[title]</local-name>
+            <parent-name>[dashboard_data.csv]</parent-name>
+            <remote-alias>title</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dashboard_data.csv_8134173CE0C5447C8696881A3D1F6F6D]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>url</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[url]</local-name>
+            <parent-name>[dashboard_data.csv]</parent-name>
+            <remote-alias>url</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dashboard_data.csv_8134173CE0C5447C8696881A3D1F6F6D]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>score</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[score]</local-name>
+            <parent-name>[dashboard_data.csv]</parent-name>
+            <remote-alias>score</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dashboard_data.csv_8134173CE0C5447C8696881A3D1F6F6D]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>published_at</remote-name>
+            <remote-type>135</remote-type>
+            <local-name>[published_at]</local-name>
+            <parent-name>[dashboard_data.csv]</parent-name>
+            <remote-alias>published_at</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dashboard_data.csv_8134173CE0C5447C8696881A3D1F6F6D]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>collected_date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[collected_date]</local-name>
+            <parent-name>[dashboard_data.csv]</parent-name>
+            <remote-alias>collected_date</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dashboard_data.csv_8134173CE0C5447C8696881A3D1F6F6D]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>title_length</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[title_length]</local-name>
+            <parent-name>[dashboard_data.csv]</parent-name>
+            <remote-alias>title_length</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dashboard_data.csv_8134173CE0C5447C8696881A3D1F6F6D]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <_.fcp.ObjectModelTableType.true...column caption='dashboard_data.csv' datatype='table' name='[__tableau_internal_object_id__].[dashboard_data.csv_8134173CE0C5447C8696881A3D1F6F6D]' role='measure' type='quantitative' />
+      <column caption='Collected Date' datatype='date' name='[collected_date]' role='dimension' type='ordinal' />
+      <column caption='Published At' datatype='datetime' name='[published_at]' role='dimension' type='ordinal' />
+      <column caption='Score' datatype='integer' name='[score]' role='measure' type='quantitative' />
+      <column caption='Source' datatype='string' name='[source]' role='dimension' type='nominal' />
+      <column caption='Title' datatype='string' name='[title]' role='dimension' type='nominal' />
+      <column caption='Title Length' datatype='integer' name='[title_length]' role='measure' type='quantitative' />
+      <column caption='Url' datatype='string' name='[url]' role='dimension' type='nominal' />
+      <layout _.fcp.SchemaViewerObjectModel.false...dim-percentage='0.5' _.fcp.SchemaViewerObjectModel.false...measure-percentage='0.4' dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <_.fcp.ObjectModelEncapsulateLegacy.true...object-graph>
+        <objects>
+          <object caption='dashboard_data.csv' id='dashboard_data.csv_8134173CE0C5447C8696881A3D1F6F6D'>
+            <properties context=''>
+              <relation connection='textscan.1asbrce1d59g0p18xo3741cz0fp4' name='dashboard_data.csv' table='[dashboard_data#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='source' ordinal='0' />
+                  <column datatype='string' name='title' ordinal='1' />
+                  <column datatype='string' name='url' ordinal='2' />
+                  <column datatype='integer' name='score' ordinal='3' />
+                  <column datatype='datetime' name='published_at' ordinal='4' />
+                  <column datatype='date' name='collected_date' ordinal='5' />
+                  <column datatype='integer' name='title_length' ordinal='6' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </_.fcp.ObjectModelEncapsulateLegacy.true...object-graph>
+    </datasource>
+    <datasource caption='dashboard_data (2)' inline='true' name='federated.0b7i1aa1bv0xkn12m1r9h1yamtw2' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='dashboard_data' name='textscan.1dg3lhm1izarpm10mgowk07w95bb'>
+            <connection class='textscan' directory='/Users/vidishaparmar/Desktop/tech_intelligence_engine/data/output' filename='dashboard_data.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <_.fcp.ObjectModelEncapsulateLegacy.false...relation connection='textscan.1dg3lhm1izarpm10mgowk07w95bb' name='dashboard_data.csv' table='[dashboard_data#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='source' ordinal='0' />
+            <column datatype='string' name='title' ordinal='1' />
+            <column datatype='string' name='url' ordinal='2' />
+            <column datatype='integer' name='score' ordinal='3' />
+            <column datatype='datetime' name='published_at' ordinal='4' />
+            <column datatype='date' name='collected_date' ordinal='5' />
+            <column datatype='integer' name='title_length' ordinal='6' />
+          </columns>
+        </_.fcp.ObjectModelEncapsulateLegacy.false...relation>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...relation connection='textscan.1dg3lhm1izarpm10mgowk07w95bb' name='dashboard_data.csv' table='[dashboard_data#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='source' ordinal='0' />
+            <column datatype='string' name='title' ordinal='1' />
+            <column datatype='string' name='url' ordinal='2' />
+            <column datatype='integer' name='score' ordinal='3' />
+            <column datatype='datetime' name='published_at' ordinal='4' />
+            <column datatype='date' name='collected_date' ordinal='5' />
+            <column datatype='integer' name='title_length' ordinal='6' />
+          </columns>
+        </_.fcp.ObjectModelEncapsulateLegacy.true...relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[dashboard_data.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>source</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[source]</local-name>
+            <parent-name>[dashboard_data.csv]</parent-name>
+            <remote-alias>source</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dashboard_data.csv_80B8DFD46608462B9BC2BA09575F6C35]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>title</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[title]</local-name>
+            <parent-name>[dashboard_data.csv]</parent-name>
+            <remote-alias>title</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dashboard_data.csv_80B8DFD46608462B9BC2BA09575F6C35]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>url</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[url]</local-name>
+            <parent-name>[dashboard_data.csv]</parent-name>
+            <remote-alias>url</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dashboard_data.csv_80B8DFD46608462B9BC2BA09575F6C35]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>score</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[score]</local-name>
+            <parent-name>[dashboard_data.csv]</parent-name>
+            <remote-alias>score</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dashboard_data.csv_80B8DFD46608462B9BC2BA09575F6C35]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>published_at</remote-name>
+            <remote-type>135</remote-type>
+            <local-name>[published_at]</local-name>
+            <parent-name>[dashboard_data.csv]</parent-name>
+            <remote-alias>published_at</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dashboard_data.csv_80B8DFD46608462B9BC2BA09575F6C35]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>collected_date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[collected_date]</local-name>
+            <parent-name>[dashboard_data.csv]</parent-name>
+            <remote-alias>collected_date</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dashboard_data.csv_80B8DFD46608462B9BC2BA09575F6C35]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>title_length</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[title_length]</local-name>
+            <parent-name>[dashboard_data.csv]</parent-name>
+            <remote-alias>title_length</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[dashboard_data.csv_80B8DFD46608462B9BC2BA09575F6C35]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <_.fcp.ObjectModelTableType.true...column caption='dashboard_data.csv' datatype='table' name='[__tableau_internal_object_id__].[dashboard_data.csv_80B8DFD46608462B9BC2BA09575F6C35]' role='measure' type='quantitative' />
+      <column caption='Collected Date' datatype='date' name='[collected_date]' role='dimension' type='ordinal' />
+      <column caption='Published At' datatype='datetime' name='[published_at]' role='dimension' type='ordinal' />
+      <column caption='Score' datatype='integer' name='[score]' role='measure' type='quantitative' />
+      <column caption='Source' datatype='string' name='[source]' role='dimension' type='nominal' />
+      <column caption='Title' datatype='string' name='[title]' role='dimension' type='nominal' />
+      <column caption='Title Length' datatype='integer' name='[title_length]' role='measure' type='quantitative' />
+      <column caption='Url' datatype='string' name='[url]' role='dimension' type='nominal' />
+      <layout _.fcp.SchemaViewerObjectModel.false...dim-percentage='0.5' _.fcp.SchemaViewerObjectModel.false...measure-percentage='0.4' dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <_.fcp.ObjectModelEncapsulateLegacy.true...object-graph>
+        <objects>
+          <object caption='dashboard_data.csv' id='dashboard_data.csv_80B8DFD46608462B9BC2BA09575F6C35'>
+            <properties context=''>
+              <relation connection='textscan.1dg3lhm1izarpm10mgowk07w95bb' name='dashboard_data.csv' table='[dashboard_data#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='source' ordinal='0' />
+                  <column datatype='string' name='title' ordinal='1' />
+                  <column datatype='string' name='url' ordinal='2' />
+                  <column datatype='integer' name='score' ordinal='3' />
+                  <column datatype='datetime' name='published_at' ordinal='4' />
+                  <column datatype='date' name='collected_date' ordinal='5' />
+                  <column datatype='integer' name='title_length' ordinal='6' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </_.fcp.ObjectModelEncapsulateLegacy.true...object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dashboard_data (2)' name='federated.0b7i1aa1bv0xkn12m1r9h1yamtw2' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0b7i1aa1bv0xkn12m1r9h1yamtw2'>
+            <column caption='Published At' datatype='datetime' name='[published_at]' role='dimension' type='ordinal' />
+            <column caption='Score' datatype='integer' name='[score]' role='measure' type='quantitative' />
+            <column-instance column='[score]' derivation='Sum' name='[sum:score:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[published_at]' derivation='Week-Trunc' name='[twk:published_at:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0b7i1aa1bv0xkn12m1r9h1yamtw2].[sum:score:qk]</rows>
+        <cols>[federated.0b7i1aa1bv0xkn12m1r9h1yamtw2].[twk:published_at:qk]</cols>
+      </table>
+      <simple-id uuid='{EB41F388-3742-47EE-90B4-528EE411D50E}' />
+    </worksheet>
+    <worksheet name='Sheet 2'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dashboard_data (2)' name='federated.0b7i1aa1bv0xkn12m1r9h1yamtw2' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0b7i1aa1bv0xkn12m1r9h1yamtw2'>
+            <column-instance column='[title]' derivation='Count' name='[cnt:title:qk]' pivot='key' type='quantitative' />
+            <column caption='Published At' datatype='datetime' name='[published_at]' role='dimension' type='ordinal' />
+            <column caption='Title' datatype='string' name='[title]' role='dimension' type='nominal' />
+            <column-instance column='[published_at]' derivation='Year' name='[yr:published_at:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+          </pane>
+        </panes>
+        <rows>[federated.0b7i1aa1bv0xkn12m1r9h1yamtw2].[yr:published_at:ok]</rows>
+        <cols>[federated.0b7i1aa1bv0xkn12m1r9h1yamtw2].[cnt:title:qk]</cols>
+      </table>
+      <simple-id uuid='{896EF99C-3051-40DF-85C1-760FD2F0609A}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='51'>
+    <window class='worksheet' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0b7i1aa1bv0xkn12m1r9h1yamtw2].[yr:published_at:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{CD652037-B827-483E-9533-D3D79AED01B1}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Sheet 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0b7i1aa1bv0xkn12m1r9h1yamtw2].[none:title:nk]</field>
+            <field>[federated.0b7i1aa1bv0xkn12m1r9h1yamtw2].[yr:published_at:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{5561299D-427E-43B5-BA1A-A6EC66A8F0EF}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='384' name='Sheet 1' width='384'>
+      iVBORw0KGgoAAAANSUhEUgAAAYAAAAGACAYAAACkx7W/AAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAAIV0lEQVR4nO3dMU9U2x7G4f8MMwOiiQ2ViRQaE4PBxN5QGktLv4ofwE6NfhYKWksbhULF
+      mNCY2JAQEWYYYYB9qkPuFW8y5jAcvO/zVCvMDrOKDb+stWZDq2mapgCI0/63JwDAv0MAAEKd
+      WwDsNAFcLOcWgMPDw/N6KwDGYAsIIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAA
+      hBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQA
+      IJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUA
+      AKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgB
+      AAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJ
+      AEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBK
+      AABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQ
+      AgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACE
+      EgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAg
+      lAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAA
+      oQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEA
+      CCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkA
+      QCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoA
+      AEIJAECo3wrA8fFx7e7u1sHBwaTmA8A56Yx7Yb/fr5cvX9bs7GzNzc3V48ePq9frTXJuAEzQ
+      2AHY2tqq27dv19HRUW1ubtZoNBIAgD/Y2FtA169fr+np6drY2Kg7d+7U7OzsJOcFwISNvQLY
+      3t6uL1++1JMnT6qqqtVqTWxSAEze2CuATqdTa2tr9fTp03r16lWNRqNJzguACWs1TdOMc2HT
+      NNXv9+vr1681Pz9fly5d+uUqYDQaVbvdrqmpqVNf73a7ZzNrAP6xsVcA/X6/nj9/Xuvr6/Xs
+      2bM6PDw8dc3m5matrKzU8vJy7e7unulEAThbYwdga2urFhYW6tGjR3Xt2rUaDAanrvnw4UM9
+      fPiwlpaW6tOnT2c6UQDO1tiHwPPz8/X27dt68eJFLSws1NWrV09dc3R0VN1ut6anp2s0GlXT
+      NCcrhcPDwxoOhzUYDOry5ctVVTUYDGp2drZardbEx3t7ezUzM1Ptdvtcx8PhsHq9Xk1NTZ3r
+      +MePH9XpdKrT6ZzreH9/v9rtdnW73YmPDw4OqtVqnYyrqnq93sTHo9Gojo+PT+7z/xw3TXPy
+      8eh+v19Xrlw5NT7v+/7v7Vr3/f/Hff/zz8A/uafHPgPY2tqq9+/f19LSUq2srNSDBw+q0/nv
+      fqyurtbc3Fzt7OzUzMxM3bx58+Q1ZwAAF8vYW0BHR0e1vr5ee3t79fHjx1+eASwuLtbGxkZ9
+      //69bty4caYTBeBs/dangN68eVOrq6t1//79Wlxc/OWngP7+dj+/ZgUAcLGMtQL49u1bvX79
+      uu7evVvb29v17t27//kgWKvV8pAYwB9grAB8/vy5ut3uyd7/cDisnZ2dSc8NgAkaKwC3bt2q
+      5eXlWltbq3v37tXOzo6/BQTwhxvrDKBpmmqa5mRrZ39/v2ZmZn7rjZwBAFwsYz0H8PO+/u/+
+      8gfg4vEvIQFCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQA
+      AIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEE
+      ACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAgl
+      AAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAo
+      AQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABC
+      CQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQ
+      SgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCA
+      UAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAA
+      hBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQA
+      IJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUA
+      AKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgB
+      AAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACPUXxDliKX70EnQAAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='198' name='Sheet 2' width='384'>
+      iVBORw0KGgoAAAANSUhEUgAAAYAAAADGCAYAAADbsVd6AAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAAJIklEQVR4nO3dy0tV7x6A8cfKNFEyrDSCahKV6KCLk6CB0DROoAOLSodSNIjCwSEI7DTy
+      DxBqVCA0qEGn6CIEOomoSZADqQbdxIywwuxikGcQL+tsO2oX07P39/lMJFy1398v6VnfvdZ6
+      d9Hk5OQkkqRwFi30AiRJC8MASFJQBkCSgjIAkhSUAZCkoAyAJAVlACQpKAMgSUEZAEkKygBI
+      UlAGQJKCMgCSFJQBkKSgDIAkBWUAJCkoAyBJQRkASQrKAEhSUAZAkoIyAJIUlAGQpKAMgCQF
+      ZQAkKSgDIElBGQBJCsoASFJQBkCSgjIAkhSUAZCkoAyAJAVlACQpKAMgSUEZAEkKygBIUlAG
+      QJKCMgCSFJQBkKSgDIAkBWUAJCkoAyBJQRkASQrKAEhSUAZAkoIyAJIUlAGQpKAMgCQFZQAk
+      KSgDIElBGQBJCsoASFJQBkCSgjIAkhSUAZCkoAyAJAVlACQpKAOgvPbx40c+fvy40MvQAhsb
+      G2NsbGyhl5F3DIAkBWUAJCkoAyBJQRkASQrKAEhSUEsWegHSXPjHPy8u9BKkvOMEIElBGQBJ
+      CsoASFJQXgMoEO/fvwdg0aLvTa+oqJjx+MnJSQBev34NQFVVFQBLlvzcj8SXL18A+PDhAwAr
+      VqzIeX1J//8MQJ5J/3D39/cD0NvbC0BlZSUAo6OjAKxduxaA9vZ2AIqLiwF48eIFAGfPngVg
+      9erVAAwPDwPQ3NwMwLZt23Je9+nTpwBcvPj9Yuvnz58BWLp0KZCFIL3eunXrAHjz5g0Ap0+f
+      zlnnVLt27QJg9+7dM/8PkDRnPF2TpKCcAPLMxMQEAC9fvgTg5MmTAJSVleUc193dDcD9+/cB
+      2LlzJwAXLlwA4NChQwBs3LgRgLdv3wLQ1dUFQG1tLQClpaUAPHz4EIB9+/YBsH79+pzXu3fv
+      HgBXrlwB4OjRowCMjIwA0NDQAMCBAwd+9T9Z0l/iBCBJQTkB5JmSkhJg9jPp5cuXA1BUVARk
+      F3vTRdp05p+ki7h1dXUADAwMALBjxw4A9uzZ81OvN9WrV68AqKmpmfH3S5p/TgCSFJQTQIHp
+      6+sDYHBwEICmpiYAnj17Bsx+Jl5dXQ1k1wRmk65FnD9/HoDW1tac76cJYHx8HIDr168D2V1C
+      W7ZsAWDx4sU/9XqS5o4TgCQF5QSQ575+/QpAT08PAENDQwAcO3YMyK4ZfPr0KefX00l3/aTn
+      CaZz9+5dAC5fvgzAwYMHAdi0aVPOcdu3b89ZV/r4xlu3bgHZ5HDkyBEANmzYMOPrSpo7TgCS
+      FJQTQJ769u0bAOfOnQNg2bJlAHR0dADZk79JeXk5kL0XP530/XT8VHfu3AHg5s2bAJw4cQLI
+      rh1MtXnz5pyvU127dg3Irg0cPnx4xvVJmjtOAJIUlBNAnrp06RKQvWff1tYGZPf9T5U2e0t7
+      AU3n+fPnQPbkbvL48WMAbty4AcDx48eB6ff2+VnpGkF67kDS/HECkKSgnADyTNoN9MGDBwCc
+      OnUKmP7MP0ln6um9/bS3T319PZA9KfzkyRPgx/v5055Ce/fuzfnzZnP16lUg2+UzXatI0h5C
+      U/cWkvT3OQFIUlBOAHkmPVmbntQ9c+bMjMc3NjbmfN2/fz+Q7RZ6+/ZtIPs8gJaWFuDHu4ge
+      PXoEZO/Vp10/p1q1ahWQ7Qaa/pzOzk4g23MofaBM2sU0fY6ApPnjBCBJQRVNpjeVFUp6jiDt
+      179y5UrgxzP/ufarH105m/Rk8b5//fvPFiYF5FtAQaV/gNesWTOvrzvdttGS5p9vAUlSUAZA
+      koIyAJIUlBeBldfSReB0O6liGhsbA/78poJonAAkKSgDIElBGQBJCsprAMpr6RqApF/nBCBJ
+      QfkksAqCdwHF5t1gv8cJQJKCMgCSFJQBkKSgDIAkBWUAJCkoAyBJQRkASQrKAEhSUAZAkoJy
+      LyBJCsoJQJKCMgCSFJQBkKSgDIAkBWUAJCkoAyBJQRkASQrKAEhSUAZAkoLyM4FVkNID7q9f
+      vwagqqoKgCVL/JEvJO/fvwdg0aLv57IVFRULuZy84wQgSUF5OqSC8uLFCwDOnj0LwOrVqwEY
+      Hh4GoLm5GYBt27YtwOr0u9JE19/fD0Bvby8AlZWVAIyOjgKwdu1aANrb2wEoLi6e13XmGycA
+      SQrKCUAF5cKFCwAcOnQIgI0bNwLw9u1bALq6ugCora0FoLS0dL6XqN8wMTEBwMuXLwE4efIk
+      AGVlZTnHdXd3A3D//n0Adu7cOV9LzEtOAJIUlBOACkK62yfdDZLO/JMVK1YAUFdXB8DAwAAA
+      O3bsmK8l6g+UlJQAcODAgRmPW758OQBFRUV/fU2FwAlAkoJyAlBBePfuHQA1NTUzHlddXQ1k
+      1wRUGPr6+gAYHBwEoKmpaQFXkz+cACQpKCcAFYRPnz4B2XvF00l3/aT7xpWfvn79CkBPTw8A
+      Q0NDABw7dgyY/edA3zkBSFJQTgAqCOXl5QCMj4/PeFz6fjpe+eXbt28AnDt3DoBly5YB0NHR
+      Afjk769yApCkoJwAVBDSbp9pL6DpPH/+HICGhoa/vibNvUuXLgHZtZy2tjbA+/5/lxOAJAXl
+      BKCCkHaFTO/tP3z4EID6+noge1L4yZMnALS2ts73EvUH0m6gDx48AODUqVOAZ/5/yglAkoIq
+      mkxplQpA2i0y7Qq5atUqIPs8gJaWFgC2bt26AKvT70p/f52dnUD29zqdxsbGnK/635wAJCko
+      JwAVpHS/+MjICAArV64EvE9c+m9OAJIUlBOAJAXlBCBJQRkASQrKAEhSUAZAkoIyAJIUlAGQ
+      pKAMgCQFZQAkKSgDIElBGQBJCsoASFJQBkCSgjIAkhSUAZCkoAyAJAVlACQpKAMgSUEZAEkK
+      ygBIUlAGQJKCMgCSFJQBkKSgDIAkBWUAJCkoAyBJQRkASQrKAEhSUAZAkoIyAJIUlAGQpKAM
+      gCQFZQAkKSgDIElBGQBJCsoASFJQBkCSgjIAkhSUAZCkoAyAJAVlACQpKAMgSUEZAEkKygBI
+      UlAGQJKCMgCSFJQBkKSgDIAkBWUAJCkoAyBJQRkASQrKAEhSUAZAkoIyAJIUlAGQpKAMgCQF
+      ZQAkKSgDIElBGQBJCsoASFJQ/wEKWt6cX0D6TQAAAABJRU5ErkJggg==
+    </thumbnail>
+  </thumbnails>
+</workbook>
